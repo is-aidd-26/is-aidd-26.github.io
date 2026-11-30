@@ -19,3 +19,12 @@
 - date: 2026-10-28
   title: '3.2. ИИ и Kubernetes'
   file: lecture_3_2.pdf
+- date: 2026-11-11
+  title: '3.3. ИИ в автоматизации CI/CD конвейеров.'
+  file: lecture_3_3.pdf
+- date: 2026-11-11
+  title: '3.4. DevSecOps: автоматический аудит безопасности.'
+  file: lecture_3_4.pdf
+- date: 2026-11-25
+  title: '4.1–4.2. Введение в Site Reliability Engineering (SRE) и Observability..'
+  file: lecture_4_1_2.pdf
