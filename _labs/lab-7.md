@@ -20,4 +20,4 @@ Make no mistakes.
 
 ## Материалы
 
-https://www.xkcd.com/724/
+[xkcd.com/724/](https://www.xkcd.com/724/)
