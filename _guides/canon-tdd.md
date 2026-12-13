@@ -1,6 +1,6 @@
 ---
 title: "Каноничный TDD и список тестов"
-num: 3
+num: 4
 summary: "Процесс Red-Green-Refactor и ведение списка тестов"
 ---
 

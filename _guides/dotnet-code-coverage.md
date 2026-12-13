@@ -1,6 +1,6 @@
 ---
 title: "Анализ покрытия тестами кода для C#/.NET"
-num: 4
+num: 5
 summary: "Coverlet, dotnet-coverage и HTML-отчёт о покрытии"
 ---
 

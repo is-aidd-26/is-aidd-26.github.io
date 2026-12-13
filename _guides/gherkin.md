@@ -1,6 +1,6 @@
 ---
 title: "Gherkin для приёмочных тестов"
-num: 5
+num: 6
 summary: "Исполняемые спецификации и Reqnroll для C#"
 ---
 
