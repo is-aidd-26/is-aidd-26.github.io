@@ -28,3 +28,6 @@
 - date: 2026-11-25
   title: '4.1–4.2. Введение в Site Reliability Engineering (SRE) и Observability..'
   file: lecture_4_1_2.pdf
+- date: 2026-12-09
+  title: '4.3. Автоматический анализ логов и Root Cause Analysis (RCA)'
+  file: lecture_4_3.pdf
